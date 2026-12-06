@@ -2,10 +2,12 @@
 
 public class QuestionBank {
 
+    // static = una sola copia para toda la clase, no una por cada banco
+    // final = una vez tiene valor ya no se puede cambiar
     // 20 preguntas de gatos + 20 de perros = 40
-    private int MAX_PREGUNTAS = 40;
-    private String CATEGORIA_1 = "Gats";
-    private String CATEGORIA_2 = "Gossos";
+    private static final int MAX_PREGUNTAS = 40;
+    private static final String CATEGORIA_1 = "Gats";
+    private static final String CATEGORIA_2 = "Gossos";
 
     private Question[] preguntas;
     private int numPreguntas;   // cuántas hay guardadas de verdad
