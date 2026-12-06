@@ -68,14 +68,16 @@ public class QuizEngine {
 
             char elegida = pedirRespuesta();
 
-            // si acierta se suma uno, si falla se dice cuál era la correcta
+            // si acierta se suma uno, y en los dos casos se dice cuál era la correcta
             if (preguntas[i].esCorrecta(elegida)) {
                 aciertos++;
                 System.out.println("Correcte!");
             } else {
-                System.out.println("Incorrecte. La resposta correcta era: "
-                        + preguntas[i].getRespuestaCorrecta());
+                System.out.println("Incorrecte!");
             }
+
+            System.out.println("La resposta correcta era: "
+                    + preguntas[i].getRespuestaCorrecta());
         }
 
         int fallos = preguntas.length - aciertos;
